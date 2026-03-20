@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Expense track</title>
+</head>
+<body>
+  <form onsubmit="formsubmit(event)">
+    <label> shoose expense:
+      <input type="number" id="amount">
+       </label>
+       <label>
+        choose description:
+        <input type="text" id="description">
+       </label>
+       <label>
+        choose category:
+        <select id="category">
+          <option value="diesel">diesel</option>
+          <option value="movie">movie</option>
+          <option value="fruits">fruits</option>
+        </select>
+       </label>
+       <label>
+        <button type="submit" value="submit" id="submit">Add Expense</button>
+       </label>
+       <ul></ul>
+  </form>
+  <script src="expensetrack.js"></script>
+  
+</body>
+</html>
